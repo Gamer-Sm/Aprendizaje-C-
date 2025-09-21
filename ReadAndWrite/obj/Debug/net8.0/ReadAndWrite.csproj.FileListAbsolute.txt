@@ -1,0 +1,15 @@
+C:\Users\PC\Desktop\Csharp\HolaMundo\ReadAndWrite\obj\Debug\net8.0\ReadAndWrite.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\Csharp\HolaMundo\ReadAndWrite\obj\Debug\net8.0\ReadAndWrite.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\Csharp\HolaMundo\ReadAndWrite\obj\Debug\net8.0\ReadAndWrite.AssemblyInfo.cs
+C:\Users\PC\Desktop\Csharp\HolaMundo\ReadAndWrite\obj\Debug\net8.0\ReadAndWrite.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Csharp\HolaMundo\ReadAndWrite\obj\Debug\net8.0\ReadAndWrite.sourcelink.json
+C:\Users\PC\Desktop\Csharp\HolaMundo\ReadAndWrite\bin\Debug\net8.0\ReadAndWrite.exe
+C:\Users\PC\Desktop\Csharp\HolaMundo\ReadAndWrite\bin\Debug\net8.0\ReadAndWrite.deps.json
+C:\Users\PC\Desktop\Csharp\HolaMundo\ReadAndWrite\bin\Debug\net8.0\ReadAndWrite.runtimeconfig.json
+C:\Users\PC\Desktop\Csharp\HolaMundo\ReadAndWrite\bin\Debug\net8.0\ReadAndWrite.dll
+C:\Users\PC\Desktop\Csharp\HolaMundo\ReadAndWrite\bin\Debug\net8.0\ReadAndWrite.pdb
+C:\Users\PC\Desktop\Csharp\HolaMundo\ReadAndWrite\obj\Debug\net8.0\ReadAndWrite.dll
+C:\Users\PC\Desktop\Csharp\HolaMundo\ReadAndWrite\obj\Debug\net8.0\refint\ReadAndWrite.dll
+C:\Users\PC\Desktop\Csharp\HolaMundo\ReadAndWrite\obj\Debug\net8.0\ReadAndWrite.pdb
+C:\Users\PC\Desktop\Csharp\HolaMundo\ReadAndWrite\obj\Debug\net8.0\ReadAndWrite.genruntimeconfig.cache
+C:\Users\PC\Desktop\Csharp\HolaMundo\ReadAndWrite\obj\Debug\net8.0\ref\ReadAndWrite.dll

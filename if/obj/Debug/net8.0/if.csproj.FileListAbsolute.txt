@@ -1,0 +1,15 @@
+C:\Users\PC\Desktop\Csharp\if\bin\Debug\net8.0\if.exe
+C:\Users\PC\Desktop\Csharp\if\bin\Debug\net8.0\if.deps.json
+C:\Users\PC\Desktop\Csharp\if\bin\Debug\net8.0\if.runtimeconfig.json
+C:\Users\PC\Desktop\Csharp\if\bin\Debug\net8.0\if.dll
+C:\Users\PC\Desktop\Csharp\if\bin\Debug\net8.0\if.pdb
+C:\Users\PC\Desktop\Csharp\if\obj\Debug\net8.0\if.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\Csharp\if\obj\Debug\net8.0\if.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\Csharp\if\obj\Debug\net8.0\if.AssemblyInfo.cs
+C:\Users\PC\Desktop\Csharp\if\obj\Debug\net8.0\if.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Csharp\if\obj\Debug\net8.0\if.sourcelink.json
+C:\Users\PC\Desktop\Csharp\if\obj\Debug\net8.0\if.dll
+C:\Users\PC\Desktop\Csharp\if\obj\Debug\net8.0\refint\if.dll
+C:\Users\PC\Desktop\Csharp\if\obj\Debug\net8.0\if.pdb
+C:\Users\PC\Desktop\Csharp\if\obj\Debug\net8.0\if.genruntimeconfig.cache
+C:\Users\PC\Desktop\Csharp\if\obj\Debug\net8.0\ref\if.dll

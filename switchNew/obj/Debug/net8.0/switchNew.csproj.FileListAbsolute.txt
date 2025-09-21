@@ -1,0 +1,15 @@
+C:\Users\PC\Desktop\Csharp\switchNew\obj\Debug\net8.0\switchNew.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\Csharp\switchNew\obj\Debug\net8.0\switchNew.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\Csharp\switchNew\obj\Debug\net8.0\switchNew.AssemblyInfo.cs
+C:\Users\PC\Desktop\Csharp\switchNew\obj\Debug\net8.0\switchNew.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Csharp\switchNew\obj\Debug\net8.0\switchNew.sourcelink.json
+C:\Users\PC\Desktop\Csharp\switchNew\bin\Debug\net8.0\switchNew.exe
+C:\Users\PC\Desktop\Csharp\switchNew\bin\Debug\net8.0\switchNew.deps.json
+C:\Users\PC\Desktop\Csharp\switchNew\bin\Debug\net8.0\switchNew.runtimeconfig.json
+C:\Users\PC\Desktop\Csharp\switchNew\bin\Debug\net8.0\switchNew.dll
+C:\Users\PC\Desktop\Csharp\switchNew\bin\Debug\net8.0\switchNew.pdb
+C:\Users\PC\Desktop\Csharp\switchNew\obj\Debug\net8.0\switchNew.dll
+C:\Users\PC\Desktop\Csharp\switchNew\obj\Debug\net8.0\refint\switchNew.dll
+C:\Users\PC\Desktop\Csharp\switchNew\obj\Debug\net8.0\switchNew.pdb
+C:\Users\PC\Desktop\Csharp\switchNew\obj\Debug\net8.0\switchNew.genruntimeconfig.cache
+C:\Users\PC\Desktop\Csharp\switchNew\obj\Debug\net8.0\ref\switchNew.dll

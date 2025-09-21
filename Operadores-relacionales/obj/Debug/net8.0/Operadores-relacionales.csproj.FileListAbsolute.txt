@@ -1,0 +1,15 @@
+C:\Users\PC\Desktop\Csharp\operadores-relacionales\obj\Debug\net8.0\Operadores-relacionales.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\Csharp\operadores-relacionales\obj\Debug\net8.0\Operadores-relacionales.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\Csharp\operadores-relacionales\obj\Debug\net8.0\Operadores-relacionales.AssemblyInfo.cs
+C:\Users\PC\Desktop\Csharp\operadores-relacionales\obj\Debug\net8.0\Operadores-relacionales.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Csharp\operadores-relacionales\obj\Debug\net8.0\Operadores-relacionales.sourcelink.json
+C:\Users\PC\Desktop\Csharp\operadores-relacionales\bin\Debug\net8.0\Operadores-relacionales.exe
+C:\Users\PC\Desktop\Csharp\operadores-relacionales\bin\Debug\net8.0\Operadores-relacionales.deps.json
+C:\Users\PC\Desktop\Csharp\operadores-relacionales\bin\Debug\net8.0\Operadores-relacionales.runtimeconfig.json
+C:\Users\PC\Desktop\Csharp\operadores-relacionales\bin\Debug\net8.0\Operadores-relacionales.dll
+C:\Users\PC\Desktop\Csharp\operadores-relacionales\bin\Debug\net8.0\Operadores-relacionales.pdb
+C:\Users\PC\Desktop\Csharp\operadores-relacionales\obj\Debug\net8.0\Operadores-relacionales.dll
+C:\Users\PC\Desktop\Csharp\operadores-relacionales\obj\Debug\net8.0\refint\Operadores-relacionales.dll
+C:\Users\PC\Desktop\Csharp\operadores-relacionales\obj\Debug\net8.0\Operadores-relacionales.pdb
+C:\Users\PC\Desktop\Csharp\operadores-relacionales\obj\Debug\net8.0\Operadores-relacionales.genruntimeconfig.cache
+C:\Users\PC\Desktop\Csharp\operadores-relacionales\obj\Debug\net8.0\ref\Operadores-relacionales.dll
